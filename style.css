@@ -35,7 +35,7 @@ header::before {
     flex-direction: column;
     align-items: center;
     justify-content: space-evenly;
-    background-image: url('./nubelson-fernandes-iE71-TMrrkE-unsplash\ \(1\).jpg');
+    background-image: url('./img/nubelson-fernandes-iE71-TMrrkE-unsplash\ \(1\).jpg');
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
@@ -166,7 +166,7 @@ ul {
 .profile-container {
     height: 100%;
     width: 100%;
-    background-image: url('./Illustration.jpg');
+    background-image: url('./img/Illustration.jpg');
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
@@ -202,7 +202,7 @@ ul {
     height: 200px;
     border-radius: 50%;
     border: 4px solid #D870DB;
-    background-image: url('./MinhaFoto.png');
+    background-image: url('./img/MinhaFoto.png');
     background-position: 50% 1%;
     background-repeat: no-repeat;
     background-size: cover;
@@ -270,7 +270,7 @@ ul {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url('./projectbg.jpg');
+    background-image: url('./img/projectbg.jpg');
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
