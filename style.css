@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -5,7 +7,373 @@
     text-decoration: none;
 }
 
-.first-sessao {
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    z-index: 99;
+}
+
+header::before {
+    content: '';
+    width: 100%;
+    left: 0;
+    height: 30px;
+    position: fixed;
+    top: 0;
+    z-index: -99;
+    background-color: #ffffff4d;
+    filter: blur(10px);
+}
+
+.hero-container {
     height: 100vh;
-    background-image: url('');
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background-image: url('./nubelson-fernandes-iE71-TMrrkE-unsplash\ \(1\).jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 10px;
+}
+
+h1 {
+    font-family: 'Oswald', sans-serif;
+    color: #fff;
+    font-size: 60px;
+}
+
+nav {
+    width: 50%;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 700px;
+}
+
+.a-item {
+    color: #fff;
+    transition: 0.5s;
+    position: relative;
+    font-family: 'Oswald', sans-serif;
+    font-size: 21px;
+}
+
+.a-item:hover {
+    color: #e151e6;
+}
+
+.a-item:focus {
+    color: #e151e6;
+}
+
+.a-item::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 5px;
+    transform-origin: right;
+    transform: scaleX(0);
+    transition: transform .5s;
+}
+
+.a-item:hover::after {
+    transform-origin: left;
+    transform: scaleX(1);
+    background-color: #e151e6;
+}
+
+.selecionado::after {
+    background-color: #e151e6;
+}
+
+.selecionado, .selecionado::after {
+    color: #e151e6;
+    transform-origin: left;
+    transform: scaleX(1);
+}
+
+.arrows {
+    width: 60px;
+    height: 172px;
+    bottom: 20px;
+    transition: 0.6s;
+}
+
+.arrows:hover {
+    transform: scale(1.1);
+}
+
+.arrows path {
+    stroke: #fff;
+    fill: transparent;
+    stroke-width: 1px;
+    animation: arrow 2s infinite;
+    -webkit-animation: arrow 2s infinite;
+}
+
+@keyframes arrow {
+    0% {opacity: 0;}
+    40% {opacity: 1;}
+    80% {opacity: 0;}
+    100% {opacity: 0;}
+}
+
+@-webkit-keyframes arrow {
+    0% {opacity: 0;}
+    40% {opacity: 1;}
+    80% {opacity: 0;}
+    100% {opacity: 0;}
+}
+
+.arrows path.a1 {
+    animation-delay: -1s;
+    -webkit-animation-delay: -1s;
+}
+
+.arrows path.a2 {
+    animation-delay: -0.5s;
+    -webkit-animation-delay: -0.5s;
+}
+
+.arrows path.a3 {
+    animation-delay: 0s;
+    -webkit-animation-delay: 0s;
+}
+
+.content-container {
+    height: 100vh;
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.profile-container {
+    height: 100%;
+    width: 100%;
+    background-image: url('./Illustration.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.profile-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.profile-content::before {
+    width: 100%;
+    height: 100vh;
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 350px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid #D870DB;
+    background-image: url('./MinhaFoto.png');
+    background-position: 50% 1%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.name-text {
+    font-family: 'Oswald', sans-serif;
+    font-size: 21px;
+    margin-top: 35px;
+}
+
+.profile-text {
+    font-family: 'Oswald', sans-serif;
+    font-size: 17px;
+    text-align: center;
+    width: 80%;
+    margin-top: 18px;
+}
+
+.profile-button {
+    width: 150px;
+    height: 50px;
+    border-radius: 15px;
+    border: none;
+    background-color: #D870DB;
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    margin-top: 35px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.profile-button:hover {
+    background-color: #9e2da1;
+}
+
+.divider {
+    width: 100%;
+    border-top: .5px solid #bfbfbf;
+    margin: 20px 0;
+}
+
+.icons-container {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+}
+
+.icon-item {
+    width: 80px;
+    height: auto;
+}
+
+.profile-sinopse {
+    width: 430px;
+    font-family: 'Oswald', sans-serif;
+    color: #fff;
+    font-size: 17px;
+    text-align: justify;
+}
+
+.project-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('./projectbg.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.project-content {
+    width: 75%;
+    height: 80%;
+    display: grid;
+    grid-template-rows: repeat(1fr, 3);
+}
+
+.position-container {
+    width: 100%;
+    display: flex;
+}
+
+.right {
+    justify-content: flex-end;
+}
+
+.left {
+    justify-content: flex-start;
+}
+
+.project-card {
+    width: 700px;
+    height: 200px;
+    background-color: #000;
+    box-shadow: 10px 10px 5px #000;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.card-reverse {
+    flex-direction: row-reverse;
+}
+
+.project-img {
+    width: 350px;
+    height: auto;
+    position: relative;
+    border-radius: 8px;
+    right: 20px;
+    top: 40px;
+}
+
+.image-reverse {
+    left: 20px;
+}
+
+.project-text {
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+}
+
+.form-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: cadetblue;
+    width: 500px;
+    height: 600px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+}
+
+input {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+
+textarea {
+    display: block;
+    width: 100%; /* se eu não colocar max-width tbm, qualquer um vai poder alterar o tamanho do textarea e isso quebra o site */
+    max-width: 100%;
+    min-width: 100%;
+    height: 300px;
+    min-height: 300px;
+    max-height: 300px;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    border: none;
+    background-color: #fff;
+    color: #333;
+    border-radius: 8px;
+    padding: 8px 10px;
 }
